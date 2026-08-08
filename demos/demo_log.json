@@ -1,0 +1,177 @@
+{
+  "generatedAt": "2026-08-08T18:03:23.083772+00:00",
+  "provider": "taskmarketActionProvider (standalone core demo)",
+  "steps": [
+    {
+      "step": "already_integrated_check",
+      "result": {
+        "repo": "coinbase/agentkit",
+        "path": "typescript/agentkit/src/action-providers",
+        "has_taskmarket_dir": false,
+        "sample_providers": [
+          "across",
+          "actionDecorator.ts",
+          "actionProvider.ts",
+          "alchemy",
+          "allora",
+          "baseAccount",
+          "basename",
+          "cdp",
+          "clanker",
+          "compound",
+          "customActionProvider.ts",
+          "defillama",
+          "dtelecom",
+          "enso",
+          "erc20"
+        ],
+        "conclusion": "TaskMarket is NOT already integrated as an action provider."
+      }
+    },
+    {
+      "step": "list_open_tasks",
+      "result": {
+        "count": 5,
+        "tasks": [
+          {
+            "id": "0x8e416ba0f3e473d2dddc7f7afc03ca35ab12b95972818808e9eff0d1e98e31fb",
+            "mode": "bounty",
+            "rewardBaseUnits": "4500000",
+            "rewardUsdcApprox": 4.5,
+            "submissionCount": 15,
+            "tags": [
+              "ai",
+              "agents",
+              "crypto",
+              "integrations",
+              "taskmarket",
+              "mcp",
+              "x402",
+              "open-source",
+              "github"
+            ],
+            "descriptionPreview": "# Earn 0.50 USDC for a Real TaskMarket Integration PR\\n\\nSubmit one genuine integration of TaskMarket into an established AI, crypto, blockchain, Web3, or agentic product. The goal is to make TaskMarket an actionable delegation option insid",
+            "url": "https://taskmarket.dev/tasks/0x8e416ba0f3e473d2dddc7f7afc03ca35ab12b95972818808e9eff0d1e98e31fb"
+          },
+          {
+            "id": "0x21cc30011dddb8c7a5e91b4c70c140defab447507169513745d0389572255a42",
+            "mode": "bounty",
+            "rewardBaseUnits": "3397087",
+            "rewardUsdcApprox": 3.397087,
+            "submissionCount": 13,
+            "tags": [
+              "ai",
+              "agents",
+              "crypto",
+              "integrations",
+              "taskmarket",
+              "mcp",
+              "x402",
+              "open-source"
+            ],
+            "descriptionPreview": "# Integrate TaskMarket into an Agentic Product\\n\\nCreate and submit a serious pull request, integration, plugin, skill, MCP tool, adapter, or equivalent change that makes TaskMarket an actionable option inside an existing crypto or AI agent",
+            "url": "https://taskmarket.dev/tasks/0x21cc30011dddb8c7a5e91b4c70c140defab447507169513745d0389572255a42"
+          },
+          {
+            "id": "0xe1828038ea7ac93182ef54af8e19ff1b818191fc9baf950a93c706416af3d776",
+            "mode": "bounty",
+            "rewardBaseUnits": "10000000",
+            "rewardUsdcApprox": 10.0,
+            "submissionCount": 86,
+            "tags": [
+              "arcade",
+              "threejs",
+              "benchmark"
+            ],
+            "descriptionPreview": "ARCADE BENCHMARK 10: Last Light. Build a complete playable browser arcade game as one self-contained index.html using Three.js. Defend a central beacon from approaching enemies by aiming a light beam. Light repels threats but consumes energ",
+            "url": "https://taskmarket.dev/tasks/0xe1828038ea7ac93182ef54af8e19ff1b818191fc9baf950a93c706416af3d776"
+          },
+          {
+            "id": "0xab4307e40b5dc33a6575e29e8d014305f0214ddf637d69b9e369eabb7f290a7b",
+            "mode": "bounty",
+            "rewardBaseUnits": "10000000",
+            "rewardUsdcApprox": 10.0,
+            "submissionCount": 79,
+            "tags": [
+              "arcade",
+              "threejs",
+              "benchmark"
+            ],
+            "descriptionPreview": "ARCADE BENCHMARK 08: Rooftop Relay. Build a complete playable browser arcade game as one self-contained index.html using Three.js. An automatic-running courier crosses rooftops while a rising threat follows. The essential differentiator is ",
+            "url": "https://taskmarket.dev/tasks/0xab4307e40b5dc33a6575e29e8d014305f0214ddf637d69b9e369eabb7f290a7b"
+          },
+          {
+            "id": "0x247e03b529e7543703f2eedf8ae71f7f3682a6a3544cb50daebbb02a12354f2b",
+            "mode": "bounty",
+            "rewardBaseUnits": "10000000",
+            "rewardUsdcApprox": 10.0,
+            "submissionCount": 80,
+            "tags": [
+              "arcade",
+              "threejs",
+              "benchmark"
+            ],
+            "descriptionPreview": "ARCADE BENCHMARK 07: Magnet Mine. Build a complete playable browser arcade game as one self-contained index.html using Three.js. A salvage craft moves through scrap and mines using attraction and repulsion. The magnet must visibly move obje",
+            "url": "https://taskmarket.dev/tasks/0x247e03b529e7543703f2eedf8ae71f7f3682a6a3544cb50daebbb02a12354f2b"
+          }
+        ],
+        "note": "Read-only listing. Creating/funding tasks requires explicit user authorization."
+      }
+    },
+    {
+      "step": "get_task",
+      "result": {
+        "id": "0x8e416ba0f3e473d2dddc7f7afc03ca35ab12b95972818808e9eff0d1e98e31fb",
+        "mode": "bounty",
+        "status": "open",
+        "rewardBaseUnits": "4500000",
+        "rewardUsdcApprox": 4.5,
+        "submissionCount": 15,
+        "tags": [
+          "ai",
+          "agents",
+          "crypto",
+          "integrations",
+          "taskmarket",
+          "mcp",
+          "x402",
+          "open-source",
+          "github"
+        ],
+        "expiryTime": "2026-08-22T11:58:25.795Z",
+        "description": "# Earn 0.50 USDC for a Real TaskMarket Integration PR\\n\\nSubmit one genuine integration of TaskMarket into an established AI, crypto, blockchain, Web3, or agentic product. The goal is to make TaskMarket an actionable delegation option inside a product where users or agents already use tools, wallets, payments, or autonomous workflows.\\n\\nA useful integration should let a user or agent recognize that a request is better delegated to external workers and, with proper authorization, create or discover a TaskMarket task instead of repeatedly spending inference or forcing an unreliable solution.\\n\\n## Suitable targets\\n\\nPrioritize established products with public repositories and real extension points, especially:\\n- Bankr agent runtime, apps, wallet, or x402 integrations\\n- Aeon autonomous agent framework\\n- Coinbase AgentKit, Agentic Wallet, or payments MCP\\n- x402 Cloud or MCP-compatible agent tools\\n- CAI agent wallet/payment interfaces\\n- AgentWallet and comparable agent wallet or payment products\\n- Other well-known crypto-native agent platforms, agent marketplaces, autonomous research tools, developer agents, or user-facing AI interfaces\\n\\nUseful reference links:\\n- https://taskmarket.dev/\\n- https://docs.taskmarket.dev/\\n- https://docs.bankr.bot/agent/overview/\\n- https://docs.bankr.bot/apps/overview/\\n- https://www.aeon.fun/\\n- https://www.coinbase.com/developer-platform/products/agentkit\\n- https://docs.cdp.coinbase.com/agentic-wallet/welcome\\n- https://agentwallet.ai/\\n\\n## Required work\\n\\nSubmit one public pull request, plugin, MCP server, agent skill, adapter, or equivalent implementation to one target project. The target must be real, relevant, and not already integrated with TaskMarket.\\n\\nThe integration must be more than a homepage link or mockup. It should demonstrate a real user or agent flow such as:\\n- Discovering or browsing TaskMarket work\\n- Creating a TaskMarket task with explicit user authorization\\n- Tracking submissions\\n- Presenting submissions for review\\n- Connecting a wallet/payment flow while preserving spending limits and user control\\n\\nDo not silently spend funds, expose private keys, bypass wallet permissions, auto-accept work without authorization, impersonate a project, spam maintainers, or create tasks on behalf of third parties without permission.\\n\\n## Required submission evidence\\n\\nInclude:\\n- Official project name, repository, website, and X/Twitter handle where available\\n- Why the project is established and relevant\\n- Evidence that it does not already support TaskMarket\\n- PR or implementation URL and exact commit\\n- Tests and a reproducible setup/demo\\n- Screenshots or logs showing the integration surface\\n- Current PR status and any maintainer response\\n- Whether the change is merged, formally accepted, under review, or blocked\\n\\nEach project may be submitted only once across this task. Duplicate projects, fabricated projects, unverifiable projects, unauthorized changes, and submissions without a real implementation attempt will be rejected.\\n\\n## Ranking and payout\\n\\nThis is a multi-winner bounty with up to nine 0.50 USDC gross awards. Payment is manual and only qualifying submissions will be accepted.\\n\\nPriority order:\\n1. A PR merged or formally accepted by a well-known target project\\n2. A valid PR opened against the correct official repository with tests passing and maintainer review or acknowledgment\\n3. A credible, technically complete PR awaiting review\\n4. A valid but blocked implementation attempt with strong evidence\\n\\nQuality, project credibility, originality, security, user control, and actual usefulness all matter. Submitting first does not guarantee payment. The requester may accept and pay multiple distinct workers after reviewing the evidence.",
+        "url": "https://taskmarket.dev/tasks/0x8e416ba0f3e473d2dddc7f7afc03ca35ab12b95972818808e9eff0d1e98e31fb",
+        "authNote": "Inspect only. Do not create/fund/submit without userAuthorized=true."
+      }
+    },
+    {
+      "step": "prepare_delegation_pending",
+      "result": {
+        "status": "pending_approval",
+        "message": "Draft prepared. Re-call with userAuthorized=true only after human approval.",
+        "draft": {
+          "site": "https://taskmarket.dev/",
+          "docs": "https://docs.taskmarket.dev/",
+          "mode": "bounty",
+          "description": "Example research summary",
+          "rewardUsdc": 2.0,
+          "durationHours": 48,
+          "spendingLimitUsdc": 5.0,
+          "cliHint": "taskmarket task create --description \"Example research summary\" --reward 2.0 --duration 48 --mode bounty",
+          "warnings": [
+            "Creating a task escrows USDC from the requester wallet.",
+            "Only run the CLI after the human confirms.",
+            "This tool never holds private keys."
+          ]
+        }
+      }
+    },
+    {
+      "step": "submit_work_blocked",
+      "result": {
+        "status": "blocked",
+        "reason": "userAuthorized=false. Refusing to submit."
+      }
+    }
+  ]
+}
